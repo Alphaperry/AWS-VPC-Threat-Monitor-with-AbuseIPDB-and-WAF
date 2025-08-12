@@ -11,6 +11,7 @@ This project is a production-ready AWS Lambda-based system that monitors VPC ing
 
 - **Real-Time VPC Flow Monitoring** via CloudWatch Logs
 - **IP Reputation Check** using AbuseIPDB API
+- **protection** against malicious Ip using **AWS WAF**
 - **Environment Variable Secrets** via AWS SSM Parameter Store
 - **Logging and Alerting**:
   - Alert data to **S3** (JSON)
